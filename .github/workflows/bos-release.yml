@@ -33,8 +33,8 @@ jobs:
           for bad in ["Free proxies", "Bot token sign-in", "Test server sign-in", "Bypass integrity check"]:
               assert bad not in names, bad
           fb = [p for p in d["patches"] if "Firebase" in p["name"]]
-          print("firebase", [(p["name"], p.get("default")) for p in fb])
-          assert all(p.get("default") is False for p in fb), fb
+          print("firebase", [(p["name"], p.get("use")) for p in fb])
+          assert all(p.get("use") is False for p in fb), fb
           PY
           ls -l patches/build/libs/*.mpp
       - name: Create release
