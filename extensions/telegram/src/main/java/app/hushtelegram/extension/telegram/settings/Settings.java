@@ -1620,7 +1620,7 @@ public class Settings extends BaseSettings {
      * up once per process, so a change shows the restart row.
      */
     public static final BooleanSetting REPAIR_FIREBASE_PUSH =
-            new BooleanSetting("hushtelegram_repair_firebase_push", TRUE, true);
+            new BooleanSetting("hushtelegram_repair_firebase_push", FALSE, true);
 
     /**
      * Telegram's Keep-Alive Service runs in front with a quiet notification, so Android stops

@@ -112,9 +112,9 @@ val repairFirebasePushPatch = bytecodePatch(
         " Telegram's original certificate. If Telegram's server still turns the sign-up down, as it does with your own" +
         " API ID, it turns on Telegram's own Keep-Alive Service and Background Connection instead, unless you've set" +
         " either one yourself. While Keep-Alive Service is on, it runs with a quiet notification so Android doesn't stop" +
-        " it in the background. On by default, except for a root mount, which keeps Telegram's own certificate." +
+        " it in the background. Off by default in the BOS fork." +
         " Turn it off in HushTelegram settings > Notifications.",
-    default = true,
+    default = false,
 ) {
     category("Fixes")
     dependsOn(settingsPatch, telegramExtensionPatch, keepAliveServicePatch)
