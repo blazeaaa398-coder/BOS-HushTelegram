@@ -1,5 +1,5 @@
 {
-  "version": "v0.0.29",
+  "version": "v0.0.30",
   "appNames": {
     "org.telegram.messenger": "Telegram",
     "org.telegram.messenger.web": "Telegram (telegram.org)",
@@ -453,164 +453,8 @@
       "options": []
     },
     {
-      "name": "Bot token sign-in",
-      "description": "Adds a Sign in with a bot token button to the phone number screen, so an account can sign in as a bot made with @BotFather. The bot sees a chat once someone messages it, without older history, contacts or stickers. Starts off. Turn it on in HushTelegram settings > Chat list.",
-      "category": "Chats",
-      "use": true,
-      "dependencies": [
-        "BytecodePatch",
-        "HushTelegram settings"
-      ],
-      "compatiblePackages": {
-        "org.telegram.messenger": [
-          "13.4.6"
-        ],
-        "org.telegram.messenger.web": [
-          "13.4.6"
-        ],
-        "org.telegram.plus": [
-          "13.4.3.0"
-        ]
-      },
-      "compatibility": [
-        {
-          "name": "Telegram",
-          "packageName": "org.telegram.messenger",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74211
-              }
-            }
-          ]
-        },
-        {
-          "name": "Telegram (telegram.org)",
-          "packageName": "org.telegram.messenger.web",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74219
-              }
-            }
-          ]
-        },
-        {
-          "name": "Plus Messenger",
-          "packageName": "org.telegram.plus",
-          "description": null,
-          "appIconColor": 38536,
-          "signatures": [
-            "6ebb622268aad319dbe8a1f414837d2843a9b35856aefb7dee2971a3d493f276"
-          ],
-          "targets": [
-            {
-              "version": "13.4.3.0",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 22790
-              }
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
       "name": "Bypass channel restrictions",
       "description": "Lets you forward, copy and save from channels and chats that turn those off. A second switch, Open restricted channels, opens channels, groups and messages Telegram marks unavailable for copyright or local law, as long as Telegram still sends them, and offers a channel that banned you on the web. Both start off. Turn them on in HushTelegram settings > Privacy.",
-      "category": "Privacy",
-      "use": true,
-      "dependencies": [
-        "BytecodePatch",
-        "HushTelegram settings"
-      ],
-      "compatiblePackages": {
-        "org.telegram.messenger": [
-          "13.4.6"
-        ],
-        "org.telegram.messenger.web": [
-          "13.4.6"
-        ],
-        "org.telegram.plus": [
-          "13.4.3.0"
-        ]
-      },
-      "compatibility": [
-        {
-          "name": "Telegram",
-          "packageName": "org.telegram.messenger",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74211
-              }
-            }
-          ]
-        },
-        {
-          "name": "Telegram (telegram.org)",
-          "packageName": "org.telegram.messenger.web",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74219
-              }
-            }
-          ]
-        },
-        {
-          "name": "Plus Messenger",
-          "packageName": "org.telegram.plus",
-          "description": null,
-          "appIconColor": 38536,
-          "signatures": [
-            "6ebb622268aad319dbe8a1f414837d2843a9b35856aefb7dee2971a3d493f276"
-          ],
-          "targets": [
-            {
-              "version": "13.4.3.0",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 22790
-              }
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Bypass integrity check",
-      "description": "Makes Telegram's two emulator checks always say your phone isn't an emulator. Starts off. Turn it on in HushTelegram settings > Privacy.",
       "category": "Privacy",
       "use": true,
       "dependencies": [
@@ -1625,84 +1469,6 @@
     {
       "name": "Folders by chat type",
       "description": "Makes Private, Groups, Channels and Bots folders in one tap. They're Telegram's own folders, so they show as tabs above the chat list and on your other devices too. Turning it off removes the ones it made, unless you renamed or changed them. Starts off. Turn it on in HushTelegram settings > Chat list.",
-      "category": "Chats",
-      "use": true,
-      "dependencies": [
-        "BytecodePatch",
-        "HushTelegram settings"
-      ],
-      "compatiblePackages": {
-        "org.telegram.messenger": [
-          "13.4.6"
-        ],
-        "org.telegram.messenger.web": [
-          "13.4.6"
-        ],
-        "org.telegram.plus": [
-          "13.4.3.0"
-        ]
-      },
-      "compatibility": [
-        {
-          "name": "Telegram",
-          "packageName": "org.telegram.messenger",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74211
-              }
-            }
-          ]
-        },
-        {
-          "name": "Telegram (telegram.org)",
-          "packageName": "org.telegram.messenger.web",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74219
-              }
-            }
-          ]
-        },
-        {
-          "name": "Plus Messenger",
-          "packageName": "org.telegram.plus",
-          "description": null,
-          "appIconColor": 38536,
-          "signatures": [
-            "6ebb622268aad319dbe8a1f414837d2843a9b35856aefb7dee2971a3d493f276"
-          ],
-          "targets": [
-            {
-              "version": "13.4.3.0",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 22790
-              }
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Free proxies",
-      "description": "Downloads a public list of MTProto proxies, times them and keeps the 10 fastest in Telegram's proxy list, refreshed every 6 hours. Telegram connects through them unless you use a proxy of your own. The phone number screen also always has the proxy button, so you can add one before you sign in, and Proxy order puts Telegram's proxy list in an order of your own, with pinned proxies on top. V2Ray-style servers routes Telegram through your own VMess, VLESS, Trojan and Shadowsocks servers by way of a proxy that runs inside Telegram. Finding proxies and V2Ray-style servers start off. Turn them on in HushTelegram settings > Chat list.",
       "category": "Chats",
       "use": true,
       "dependencies": [
@@ -4799,7 +4565,8 @@
           ]
         }
       ],
-      "options": []
+      "options": [],
+      "default": false
     },
     {
       "name": "Reveal spoilers",
@@ -5352,84 +5119,6 @@
       "name": "Swipe back on profiles",
       "description": "Makes a swipe right on a profile's photos or media tabs go back, like the rest of the profile. Starts off. Turn it on in HushTelegram settings > Look and feel.",
       "category": "Interface",
-      "use": true,
-      "dependencies": [
-        "BytecodePatch",
-        "HushTelegram settings"
-      ],
-      "compatiblePackages": {
-        "org.telegram.messenger": [
-          "13.4.6"
-        ],
-        "org.telegram.messenger.web": [
-          "13.4.6"
-        ],
-        "org.telegram.plus": [
-          "13.4.3.0"
-        ]
-      },
-      "compatibility": [
-        {
-          "name": "Telegram",
-          "packageName": "org.telegram.messenger",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74211
-              }
-            }
-          ]
-        },
-        {
-          "name": "Telegram (telegram.org)",
-          "packageName": "org.telegram.messenger.web",
-          "description": null,
-          "appIconColor": 2796526,
-          "signatures": [
-            "49c1522548ebacd46ce322b6fd47f6092bb745d0f88082145caf35e14dcc38e1"
-          ],
-          "targets": [
-            {
-              "version": "13.4.6",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 74219
-              }
-            }
-          ]
-        },
-        {
-          "name": "Plus Messenger",
-          "packageName": "org.telegram.plus",
-          "description": null,
-          "appIconColor": 38536,
-          "signatures": [
-            "6ebb622268aad319dbe8a1f414837d2843a9b35856aefb7dee2971a3d493f276"
-          ],
-          "targets": [
-            {
-              "version": "13.4.3.0",
-              "experimental": false,
-              "versionCodes": {
-                "ARM64_V8A": 22790
-              }
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Test server sign-in",
-      "description": "Shows Telegram's Test Backend box on the sign-in screen for every new account. Tick it to sign that account in on Telegram's test servers, kept apart from your other accounts. Starts off. Turn it on in HushTelegram settings > Chat list.",
-      "category": "Chats",
       "use": true,
       "dependencies": [
         "BytecodePatch",
