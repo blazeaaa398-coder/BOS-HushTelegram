@@ -8,7 +8,7 @@
  * Forked from:
  * https://gitlab.com/ReVanced/revanced-patches/-/blob/main/patches/src/main/kotlin/app/revanced/patches/shared/misc/extension/SharedExtensionPatch.kt
  */
-package app.morphe.patches.shared.misc.extension
+package app.morphe.patches.telegram.shared.misc.extension
 
 import app.morphe.patcher.Fingerprint
 import app.morphe.util.names.addInstruction

@@ -15,8 +15,8 @@ package app.morphe.patches.telegram.misc.extension
 import app.morphe.util.names.addInstruction
 import app.morphe.patcher.patch.PatchException
 import app.morphe.patcher.patch.bytecodePatch
-import app.morphe.patches.shared.misc.extension.EXTENSION_CLASS_DESCRIPTOR
-import app.morphe.patches.shared.misc.extension.sharedExtensionPatch
+import app.morphe.patches.telegram.shared.misc.extension.EXTENSION_CLASS_DESCRIPTOR
+import app.morphe.patches.telegram.shared.misc.extension.sharedExtensionPatch
 import app.morphe.util.superclassChain
 import app.morphe.util.names.giveExtensionHostNames
 import app.morphe.util.names.origName

@@ -6,7 +6,7 @@ package app.morphe.patches.telegram.misc.theme
 
 import app.morphe.patcher.patch.BytecodePatchContext
 import app.morphe.patcher.patch.bytecodePatch
-import app.morphe.patches.shared.misc.extension.EXTENSION_CLASS_DESCRIPTOR
+import app.morphe.patches.telegram.shared.misc.extension.EXTENSION_CLASS_DESCRIPTOR
 import app.morphe.patches.telegram.misc.extension.patchLog
 import app.morphe.patches.telegram.misc.extension.telegramExtensionPatch
 import app.morphe.patches.telegram.misc.extension.writeStub
