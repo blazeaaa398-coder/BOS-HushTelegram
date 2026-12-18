@@ -36,3 +36,6 @@ them, so the features cannot turn on.
   phone are lost. Back up the Morphe signing key.
 - No Liquid Glass patch exists upstream; none added.
 - Not device-tested by Orion.
+
+## 2026-12-18 tracker defaults
+- Strip link tracking in-app setting now defaults ON (was off): tracking tags are removed from opened/shared links by default. Disable analytics already default ON. Local URL cleaning only, no network/trackers added. Copy/paste and sent-link cleaning switches unchanged.

@@ -374,13 +374,15 @@ public class LinkRoutingTest {
         LinkRouting.watchPaste(new android.view.View(context), android.R.id.paste);
     }
 
-    @Test public void cleaningDefaultsOffAndRoutingDefaultsOn() {
-        assertFalse(Settings.STRIP_LINK_TRACKING.get());
+    @Test public void cleaningAndRoutingDefaultOn() {
+        // BOS: block trackers always, so link cleaning ships on.
+        assertTrue(Settings.STRIP_LINK_TRACKING.get());
         assertTrue(Settings.OPEN_EXTERNAL_LINKS.get());
-        assertSame(tracked, LinkRouting.cleanOpenedUri(tracked, false, new boolean[1]));
+        assertEquals("https://example.com/p%2Fart#same%20anchor",
+                LinkRouting.cleanOpenedUri(tracked, false, new boolean[1]).toString());
         Intent share = share(tracked.toString());
-        assertSame(share, LinkRouting.cleanShareIntent(share));
-        assertNoCount();
+        assertEquals("https://example.com/p%2Fart#same%20anchor",
+                LinkRouting.cleanShareIntent(share).getStringExtra(Intent.EXTRA_TEXT));
     }
 
     @Test public void cleaningKeepsPathFragmentBytesAndOriginalObjects() {

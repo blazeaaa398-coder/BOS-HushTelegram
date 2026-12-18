@@ -1574,7 +1574,7 @@ public class Settings extends BaseSettings {
 
     /** Optional local URL cleaning at verified open/share sinks; unknown query keys preserve the URL. */
     public static final BooleanSetting STRIP_LINK_TRACKING =
-            new BooleanSetting("hushtelegram_strip_link_tracking", FALSE);
+            new BooleanSetting("hushtelegram_strip_link_tracking", TRUE);
 
     /**
      * The account's sign-in token Telegram adds to links for the sites its server lists for automatic

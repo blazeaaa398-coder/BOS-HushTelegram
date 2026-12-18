@@ -499,14 +499,14 @@ public class HushTelegramPreferenceFragmentTest {
             assertEquals("Removes tracking tags like utm_source, gclid and fbclid from links you open or share. A link"
                     + " with any other tag is left unchanged.",
                     String.valueOf(page.findPreference(Settings.STRIP_LINK_TRACKING.key).getSummary()));
-            // Browser routing is on as shipped; optional tracking cleaning has its own off default.
+            // Browser routing and tracking cleaning are on as shipped (BOS: block trackers always).
             for (BooleanSetting setting : Arrays.asList(Settings.HIDE_ADS, Settings.DISABLE_ANALYTICS,
                     Settings.DISABLE_UPDATE_CHECKS, Settings.HIDE_PROMOTIONAL_BANNERS, Settings.HIDE_SPONSORED_PROXY,
                     Settings.HIDE_POPULAR_APPS, Settings.OPEN_EXTERNAL_LINKS, Settings.DISABLE_CHANNEL_PULL,
                     Settings.REPAIR_FIREBASE_PUSH, Settings.KEEP_ALIVE_RUNNING)) {
                 assertTrue(setting.key, ((SwitchPreference) page.findPreference(setting.key)).isChecked());
             }
-            assertFalse(Settings.STRIP_LINK_TRACKING.key,
+            assertTrue(Settings.STRIP_LINK_TRACKING.key,
                     ((SwitchPreference) page.findPreference(Settings.STRIP_LINK_TRACKING.key)).isChecked());
             assertEquals("No automatic sign-in on Telegram's sites",
                     String.valueOf(page.findPreference(Settings.SKIP_AUTOLOGIN.key).getTitle()));
