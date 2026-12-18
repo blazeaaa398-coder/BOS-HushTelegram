@@ -1,5 +1,5 @@
 {
-  "version": "v0.0.30",
+  "version": "v0.0.31",
   "appNames": {
     "org.telegram.messenger": "Telegram",
     "org.telegram.messenger.web": "Telegram (telegram.org)",
